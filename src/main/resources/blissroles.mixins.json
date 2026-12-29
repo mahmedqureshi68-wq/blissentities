@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.blissroles.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["SourceAccessor", "JoinMessageMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
